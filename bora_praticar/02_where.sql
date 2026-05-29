@@ -1,0 +1,1 @@
+ELECT * FROM transacoes WHERE QtdePontos = 50;
